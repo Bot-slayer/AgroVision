@@ -1,0 +1,13 @@
+node_modules/
+mobile/node_modules/
+frontend_backup/
+backend/
+.venv/
+venv/
+__pycache__/
+.expo/
+mobile/.expo/
+dist/
+mobile/dist/
+*.h5
+*.log
